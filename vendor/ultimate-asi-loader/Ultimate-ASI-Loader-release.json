@@ -1,0 +1,7 @@
+{
+  "name": "Ultimate ASI Loader",
+  "version": "9.7.4",
+  "upstream": "https://github.com/ThirteenAG/Ultimate-ASI-Loader",
+  "file": "winmm.dll",
+  "sha256": "ec2f4824eca58dd40f425756a4a7cec77b8e381f21d11d7c846ec4b339b617ab"
+}
